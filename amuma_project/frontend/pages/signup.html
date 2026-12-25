@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Create an Amuma account.">
+        <title>Signup | Amuma</title>
+        <link rel="icon" href="../assets/img/logo.png" type="image/png">
+        <link rel="stylesheet" href="../src/css/style.css">
+        <script src="../src/js/api.js" defer></script>
+        <script src="../src/js/main.js" defer></script>
+    </head>
+    <body data-page="signup">
+        <a class="skip-link" href="#main">Skip to content</a>
+
+        <header class="site-header">
+            <div class="header-inner">
+                <a class="brand" href="../index.html" aria-label="Amuma home">
+                    <img src="../assets/img/logo.png" alt="" class="brand-logo">
+                    <span>Amuma</span>
+                </a>
+                <nav aria-label="Main navigation">
+                    <a href="../index.html">Feed</a>
+                    <a href="../pages/profile.html">Profile</a>
+                    <a href="../pages/about.html">About Us</a>
+                    <a href="../pages/login.html">Login</a>
+                    <a href="../pages/signup.html" aria-current="page">Signup</a>
+                </nav>
+            </div>
+        </header>
+
+        <main id="main" class="account-main">
+            <section class="account-story">
+                <span class="eyebrow">CARE FOR YOUR VOICE</span>
+                <h1>A little more care.<br>A little less noise.</h1>
+                <p>A welcoming space for stories, ideas, and personal boundaries.</p>
+                <img src="../assets/img/community.png" alt="Illustration of people sharing a conversation">
+            </section>
+
+            <section class="card account-card">
+                <span class="eyebrow">JOIN AMUMA</span>
+                <h2>Create an account</h2>
+                <p>Your password is stored as a salted PBKDF2-SHA256 hash on the backend.</p>
+                <form id="signup-form">
+                    <label for="display-name">Display name</label>
+                    <input id="display-name" maxlength="40" required placeholder="Jason" autocomplete="name">
+                    <label for="email">Email</label>
+                    <input id="email" type="email" required placeholder="jason@example.com" autocomplete="email">
+                    <label for="password">Password</label>
+                    <div class="password-field">
+                        <input id="password" type="password" minlength="8" required placeholder="At least 8 characters" autocomplete="new-password">
+                        <button type="button" id="toggle-password" aria-pressed="false">Show</button>
+                    </div>
+                    <label for="confirm-password">Confirm password</label>
+                    <input id="confirm-password" type="password" minlength="8" required autocomplete="new-password">
+                    <p id="form-error" class="form-error" role="alert"></p>
+                    <button class="button full-width" type="submit">Create account</button>
+                </form>
+                <p class="account-switch">
+                    Already exploring?
+                    <a href="login.html">Login</a>
+                </p>
+                <a href="../index.html" class="guest-link">Explore as a guest →</a>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Amuma — Your voice matters. Your privacy does too.</p>
+            <small>Full-stack student project · FastAPI + SQLModel + Vanilla JS.</small>
+        </footer>
+
+        <div id="status-message" class="status-message" role="status" aria-live="polite"></div>
+    </body>
+</html>

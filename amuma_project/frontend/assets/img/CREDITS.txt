@@ -1,0 +1,16 @@
+AMUMA SUPPLIED ASSETS
+
+logo.png: symbol cropped from the project owner's image(7).png.
+community.png: project owner's image(3).png, copied unchanged.
+wellbeing.png: project owner's image(4).png, copied unchanged.
+creative.png: project owner's image(5).png, copied unchanged.
+
+Original creators and sources were not provided.
+Add the source links and any required attribution before submission:
+
+Logo creator/source:
+Community illustration creator/source:
+Wellbeing illustration creator/source:
+Creative illustration creator/source:
+
+No AI-generated bitmap images were included.

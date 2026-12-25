@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="About Amuma — a full-stack social media project.">
+        <title>About Us | Amuma</title>
+        <link rel="icon" href="../assets/img/logo.png" type="image/png">
+        <link rel="stylesheet" href="../src/css/style.css">
+        <script src="../src/js/api.js" defer></script>
+        <script src="../src/js/main.js" defer></script>
+    </head>
+    <body data-page="about">
+        <a class="skip-link" href="#main">Skip to content</a>
+
+        <header class="site-header">
+            <div class="header-inner">
+                <a class="brand" href="../index.html" aria-label="Amuma home">
+                    <img src="../assets/img/logo.png" alt="" class="brand-logo">
+                    <span>Amuma</span>
+                </a>
+                <nav aria-label="Main navigation">
+                    <a href="../index.html">Feed</a>
+                    <a href="../pages/profile.html">Profile</a>
+                    <a href="../pages/about.html" aria-current="page">About Us</a>
+                    <a href="../pages/login.html">Login</a>
+                    <a href="../pages/signup.html">Signup</a>
+                </nav>
+            </div>
+        </header>
+
+        <main id="main" class="main-content">
+            <section class="page-heading">
+                <span class="eyebrow">THE STORY BEHIND AMUMA</span>
+                <h1>Care belongs online, too.</h1>
+                <p>Your voice matters. Your privacy does too.</p>
+            </section>
+
+            <figure class="about-image">
+                <img src="../assets/img/community.png" alt="Illustration of a small group sharing a conversation">
+                <figcaption>Connection and community are at the heart of Amuma.</figcaption>
+            </figure>
+
+            <section class="card story-card">
+                <span class="eyebrow">A BISAYA NAME. A HUMAN PURPOSE.</span>
+                <h2>Amuma: care and nurture.</h2>
+                <p>Amuma takes inspiration from the Bisaya term associated with care and nurture. The concept cares for both people's voices and their personal boundaries.</p>
+                <p>The goal is to let people connect, share ideas, and express themselves freely while minimizing unnecessary collection of personal information.</p>
+                <blockquote>
+                    “Sa Amuma, importante ang imong tingog ug ang imong pribasiya.”
+                    <small>At Amuma, your voice and your privacy matter.</small>
+                </blockquote>
+            </section>
+
+            <div class="values-grid">
+                <section class="card">
+                    <h3>Authentication</h3>
+                    <p>Salted PBKDF2-HMAC-SHA256 password hashing and signed HS256 JWT access tokens.</p>
+                </section>
+                <section class="card">
+                    <h3>Authorization</h3>
+                    <p>Only the author (or an <code>admin</code> moderator) can edit or delete posts and comments.</p>
+                </section>
+                <section class="card">
+                    <h3>API Documentation</h3>
+                    <p>Live OpenAPI docs via <a href="/docs" target="_blank">Swagger UI (/docs)</a> and <a href="/redoc" target="_blank">ReDoc (/redoc)</a>.</p>
+                </section>
+            </div>
+
+            <section class="card">
+                <h2>How this app works</h2>
+                <p>The frontend uses HTML, CSS, and Vanilla JavaScript communicating with a modular <strong>FastAPI</strong> backend (<code>APIRouter</code> + <strong>SQLModel</strong> + SQLite).</p>
+                <p>No trackers, ads, or external image requests are used. Only the JWT Bearer token is stored in the browser to keep your session signed in.</p>
+                <h3 class="team-heading">PROJECT DETAILS</h3>
+                <p><strong>Created by:</strong> Jason Ray J. de Guia</p>
+                <p><strong>Course and section:</strong> BSDS 3B</p>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Amuma — Your voice matters. Your privacy does too.</p>
+            <small>Full-stack student project · FastAPI + SQLModel + Vanilla JS.</small>
+        </footer>
+
+        <div id="status-message" class="status-message" role="status" aria-live="polite"></div>
+    </body>
+</html>
